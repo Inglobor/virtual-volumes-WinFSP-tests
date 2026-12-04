@@ -1,0 +1,106 @@
+namespace WW.VV.Tests.Generated.Windows.WinFSP.Native.Core.Tests.Objects.Enum
+{
+	[Microsoft.VisualStudio.TestTools.UnitTesting.TestClass]
+	public class Enum_DeletedContent: WW.VV.Tests.Common.TestCaseBase
+	{
+		[System.Runtime.Versioning.SupportedOSPlatform("windows")]
+		[Microsoft.VisualStudio.TestTools.UnitTesting.TestMethod(DisplayName = "[VV] Enumerate deleted file")]
+		[WW.VV.Tests.Common.Attributes.Generated(LogicalPath="/Windows/WinFSP/Native/Core/Tests/Objects/Enum/Enum_DeletedContent/Wrappers_VV_Factory_CreateMinimalWrapper")]
+		public void Wrappers_VV_Factory_CreateMinimalWrapper()
+		{
+			using (new global::WW.VV.Tests.Common.TestMonitoringScope())
+			{
+				var wrapper = () => global::WW.VV.Wrappers.WinFSP_VV.WinFSP_VVFileSystemWrapper2.Create(global::WW.VV.Wrappers.VV.Factory.CreateMinimalWrapper(), GetTestSpecificPath());
+				RunTestNoCheck(global::WW.VV.Core.Tests.Objects.Enum.Enum_DeletedContent, () => global::WW.VV.Wrappers.NTFS.NtfsFileSystemWrapperX.Construct(wrapper));
+			}
+		}
+		[System.Runtime.Versioning.SupportedOSPlatform("windows")]
+		[Microsoft.VisualStudio.TestTools.UnitTesting.TestMethod(DisplayName = "[VV] Enumerate deleted file")]
+		[WW.VV.Tests.Common.Attributes.Generated(LogicalPath="/Windows/WinFSP/Native/Core/Tests/Objects/Enum/Enum_DeletedContent/Wrappers_VV_Factory_CreateWrapper_VV_Writeable_ABC_1")]
+		public void Wrappers_VV_Factory_CreateWrapper_VV_Writeable_ABC_1()
+		{
+			using (new global::WW.VV.Tests.Common.TestMonitoringScope())
+			{
+				var wrapper = () => global::WW.VV.Wrappers.WinFSP_VV.WinFSP_VVFileSystemWrapper2.Create(global::WW.VV.Wrappers.VV.Factory.CreateWrapper_VV_Writeable_ABC_1(), GetTestSpecificPath());
+				RunTestNoCheck(global::WW.VV.Core.Tests.Objects.Enum.Enum_DeletedContent, () => global::WW.VV.Wrappers.NTFS.NtfsFileSystemWrapperX.Construct(wrapper));
+			}
+		}
+		[System.Runtime.Versioning.SupportedOSPlatform("windows")]
+		[Microsoft.VisualStudio.TestTools.UnitTesting.TestMethod(DisplayName = "VV Enumerate deleted file")]
+		[WW.VV.Tests.Common.Attributes.Generated(LogicalPath="/Windows/WinFSP/Native/Core/Tests/Objects/Enum/Enum_DeletedContent/Layers_LocalMirror_Tests_Setups_LM_L__ABC__1")]
+		public void Layers_LocalMirror_Tests_Setups_LM_L__ABC__1()
+		{
+			using (new global::WW.VV.Tests.Common.TestMonitoringScope())
+			{
+				var wrapper = () => global::WW.VV.Wrappers.WinFSP_VV.WinFSP_VVFileSystemWrapper2.Create(global::WW.VV.Layers.LocalMirror.Tests.Setups.LM_L__ABC__1(), GetTestSpecificPath());
+				RunTestNoCheck(global::WW.VV.Core.Tests.Objects.Enum.Enum_DeletedContent, () => global::WW.VV.Wrappers.NTFS.NtfsFileSystemWrapperX.Construct(wrapper));
+			}
+		}
+		[System.Runtime.Versioning.SupportedOSPlatform("windows")]
+		[Microsoft.VisualStudio.TestTools.UnitTesting.TestMethod(DisplayName = "VV Enumerate deleted file")]
+		[WW.VV.Tests.Common.Attributes.Generated(LogicalPath="/Windows/WinFSP/Native/Core/Tests/Objects/Enum/Enum_DeletedContent/Layers_LocalMirror_Tests_Setups_LM_L__ABC_RO__1")]
+		public void Layers_LocalMirror_Tests_Setups_LM_L__ABC_RO__1()
+		{
+			using (new global::WW.VV.Tests.Common.TestMonitoringScope())
+			{
+				var wrapper = () => global::WW.VV.Wrappers.WinFSP_VV.WinFSP_VVFileSystemWrapper2.Create(global::WW.VV.Layers.LocalMirror.Tests.Setups.LM_L__ABC_RO__1(), GetTestSpecificPath());
+				RunTestNoCheck(global::WW.VV.Core.Tests.Objects.Enum.Enum_DeletedContent, () => global::WW.VV.Wrappers.NTFS.NtfsFileSystemWrapperX.Construct(wrapper));
+			}
+		}
+		[System.Runtime.Versioning.SupportedOSPlatform("windows")]
+		[Microsoft.VisualStudio.TestTools.UnitTesting.TestMethod(DisplayName = "VV Enumerate deleted file")]
+		[WW.VV.Tests.Common.Attributes.Generated(LogicalPath="/Windows/WinFSP/Native/Core/Tests/Objects/Enum/Enum_DeletedContent/Layers_LocalMirror_Tests_Setups_LM_L__ABC_RO__2")]
+		public void Layers_LocalMirror_Tests_Setups_LM_L__ABC_RO__2()
+		{
+			using (new global::WW.VV.Tests.Common.TestMonitoringScope())
+			{
+				var wrapper = () => global::WW.VV.Wrappers.WinFSP_VV.WinFSP_VVFileSystemWrapper2.Create(global::WW.VV.Layers.LocalMirror.Tests.Setups.LM_L__ABC_RO__2(), GetTestSpecificPath());
+				RunTestNoCheck(global::WW.VV.Core.Tests.Objects.Enum.Enum_DeletedContent, () => global::WW.VV.Wrappers.NTFS.NtfsFileSystemWrapperX.Construct(wrapper));
+			}
+		}
+		[System.Runtime.Versioning.SupportedOSPlatform("windows")]
+		[Microsoft.VisualStudio.TestTools.UnitTesting.TestMethod(DisplayName = "VV Enumerate deleted file")]
+		[WW.VV.Tests.Common.Attributes.Generated(LogicalPath="/Windows/WinFSP/Native/Core/Tests/Objects/Enum/Enum_DeletedContent/Layers_PerforceMirror_Tests_Setups_LM_L__ABC__1")]
+		public void Layers_PerforceMirror_Tests_Setups_LM_L__ABC__1()
+		{
+			using (new global::WW.VV.Tests.Common.TestMonitoringScope())
+			{
+				var wrapper = () => global::WW.VV.Wrappers.WinFSP_VV.WinFSP_VVFileSystemWrapper2.Create(global::WW.VV.Layers.PerforceMirror.Tests.Setups.LM_L__ABC__1(), GetTestSpecificPath());
+				RunTestNoCheck(global::WW.VV.Core.Tests.Objects.Enum.Enum_DeletedContent, () => global::WW.VV.Wrappers.NTFS.NtfsFileSystemWrapperX.Construct(wrapper));
+			}
+		}
+		[System.Runtime.Versioning.SupportedOSPlatform("windows")]
+		[Microsoft.VisualStudio.TestTools.UnitTesting.TestMethod(DisplayName = "VV Enumerate deleted file")]
+		[WW.VV.Tests.Common.Attributes.Generated(LogicalPath="/Windows/WinFSP/Native/Core/Tests/Objects/Enum/Enum_DeletedContent/Layers_PerforceMirror_Tests_Setups_LM_L__ABC_RO__1")]
+		public void Layers_PerforceMirror_Tests_Setups_LM_L__ABC_RO__1()
+		{
+			using (new global::WW.VV.Tests.Common.TestMonitoringScope())
+			{
+				var wrapper = () => global::WW.VV.Wrappers.WinFSP_VV.WinFSP_VVFileSystemWrapper2.Create(global::WW.VV.Layers.PerforceMirror.Tests.Setups.LM_L__ABC_RO__1(), GetTestSpecificPath());
+				RunTestNoCheck(global::WW.VV.Core.Tests.Objects.Enum.Enum_DeletedContent, () => global::WW.VV.Wrappers.NTFS.NtfsFileSystemWrapperX.Construct(wrapper));
+			}
+		}
+		[System.Runtime.Versioning.SupportedOSPlatform("windows")]
+		[Microsoft.VisualStudio.TestTools.UnitTesting.TestMethod(DisplayName = "Enumerate deleted file")]
+		[WW.VV.Tests.Common.Attributes.Generated(LogicalPath="/Windows/WinFSP/Native/Core/Tests/Objects/Enum/Enum_DeletedContent/Core_Tests_Objects_Attributes_CreateWrapper_VV_WriteAndStaticLayer_ABC")]
+		public void Core_Tests_Objects_Attributes_CreateWrapper_VV_WriteAndStaticLayer_ABC()
+		{
+			using (new global::WW.VV.Tests.Common.TestMonitoringScope())
+			{
+				var wrapper = () => global::WW.VV.Wrappers.WinFSP_VV.WinFSP_VVFileSystemWrapper2.Create(global::WW.VV.Core.Tests.Objects.Attributes.CreateWrapper_VV_WriteAndStaticLayer_ABC(), GetTestSpecificPath());
+				RunTestNoCheck(global::WW.VV.Core.Tests.Objects.Enum.Enum_DeletedContent, () => global::WW.VV.Wrappers.NTFS.NtfsFileSystemWrapperX.Construct(wrapper));
+			}
+		}
+		[System.Runtime.Versioning.SupportedOSPlatform("windows")]
+		[Microsoft.VisualStudio.TestTools.UnitTesting.TestMethod(DisplayName = "VV Enumerate deleted file")]
+		[WW.VV.Tests.Common.Attributes.Generated(LogicalPath="/Windows/WinFSP/Native/Core/Tests/Objects/Enum/Enum_DeletedContent/Core_Tests_Objects_Delete_CreateWrapper_VV_WriteLayer_ABC_Readonly")]
+		public void Core_Tests_Objects_Delete_CreateWrapper_VV_WriteLayer_ABC_Readonly()
+		{
+			using (new global::WW.VV.Tests.Common.TestMonitoringScope())
+			{
+				var wrapper = () => global::WW.VV.Wrappers.WinFSP_VV.WinFSP_VVFileSystemWrapper2.Create(global::WW.VV.Core.Tests.Objects.Delete.CreateWrapper_VV_WriteLayer_ABC_Readonly(), GetTestSpecificPath());
+				RunTestNoCheck(global::WW.VV.Core.Tests.Objects.Enum.Enum_DeletedContent, () => global::WW.VV.Wrappers.NTFS.NtfsFileSystemWrapperX.Construct(wrapper));
+			}
+		}
+	}
+}

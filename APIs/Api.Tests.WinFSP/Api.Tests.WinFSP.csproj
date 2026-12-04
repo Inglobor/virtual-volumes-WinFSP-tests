@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<AssemblyName>WW.VV.$(MSBuildProjectName)</AssemblyName>
+		<RootNamespace>WW.VV.$(MSBuildProjectName.Replace(" ", "_"))</RootNamespace>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.13" />
+		<PackageReference Include="VirtualVolumes.Adapters.WinFSP" Version="0.10.0-13" />
+		
+		<PackageReference Include="VirtualVolumes.Testing" Version="0.10.0-beta.224" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\..\Wrappers\Wrappers.WinFSP-VV\Wrappers.WinFSP-VV.csproj" />
+	</ItemGroup>
+</Project>
